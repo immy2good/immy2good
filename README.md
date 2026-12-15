@@ -2,7 +2,7 @@
 
 **Trading tools & AI systems that do real work**
 
-Founder of iTradeAIMS · Birmingham, UK · MQL5 · Pine Script · AI agent engineering
+Founder of iTradeAIMS.net, AIMSCortex.com and ChartBridge.com · Birmingham, UK · MQL5 · Pine Script · AI agent engineering
 
 Since 2011 I've built MT4/MT5 Expert Advisors, indicators and Pine Script tools, plus the AI agent workflows I use to ship them. Spec-first, test-heavy, verified before done.
 
