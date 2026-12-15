@@ -9,6 +9,7 @@ Since 2011 I've built MT4/MT5 Expert Advisors, indicators and Pine Script tools,
 [![Website](https://img.shields.io/badge/Website-imyousafzai.com-0A66C2?style=flat-square)](https://imyousafzai.com)
 [![iTradeAIMS](https://img.shields.io/badge/iTradeAIMS-itradeaims.net-1F8A70?style=flat-square)](https://itradeaims.net)
 [![Cortex](https://img.shields.io/badge/Cortex-aimscortex.com-5B4BDB?style=flat-square)](https://aimscortex.com)
+[![ChartBridge](https://img.shields.io/badge/ChartBridge-chartbridge.com-0E7490?style=flat-square)](https://chartbridge.com)
 [![TradingView](https://img.shields.io/badge/TradingView-iTradeAIMS-131722?style=flat-square&logo=tradingview&logoColor=white)](https://www.tradingview.com/u/iTradeAIMS/)
 [![YouTube](https://img.shields.io/badge/YouTube-iTradeAIMS-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@iTradeAIMS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Immy%20Yousafzai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/immy-yousafzai/)
