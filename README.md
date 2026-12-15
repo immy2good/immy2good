@@ -41,7 +41,7 @@ The code is private, but I'm happy to walk through any of it on a call.
 ## 🚀 Live products
 
 - **AIMS Cortex** ([aimscortex.com](https://aimscortex.com)): my Windows desktop trading app for retail traders, currently v1.2.11 and in early access. It runs beside MT4 or MT5 with charts, risk-based order sizing and a Risk Guard that every order passes. Traders can work with Hoot, the built-in AI assistant, or connect Claude Code, Codex or Cursor over MCP or REST. [Download for Windows](https://downloads.aimscortex.com/iTradeAIMS-Cortex-1.2.11-win-x64.exe).
-- **ChartBridge** ([chartbridge.com](https://chartbridge.com)): a TradingView-to-MetaTrader bridge, a live, released product. It turns TradingView alerts into MetaTrader orders, with risk-based sizing, broker symbol mapping and trade logs. I was trading domain lead and MQL4/MQL5 developer: I owned the MT4 and MT5 EAs and the MetaTrader integration, tested the full signal path end to end, and contributed to the React/Next.js front end.
+- **ChartBridge** ([chartbridge.com](https://chartbridge.com)): a live, released TradingView-to-MetaTrader bridge. It turns TradingView alerts into MetaTrader orders, with risk-based sizing, broker symbol mapping and trade logs. I was trading domain lead and MQL4/MQL5 developer: I owned the MT4 and MT5 EAs and the MetaTrader integration, tested the full signal path end to end, and contributed to the React/Next.js front end.
 
 ## 🛠️ What I build
 
