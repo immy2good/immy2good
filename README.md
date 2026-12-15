@@ -1,4 +1,4 @@
-# Hi, I'm Immy Yousafzai 👋
+# Hi, I M Yousafzai 👋
 
 **Trading tools & AI systems that do real work**
 
